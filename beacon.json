@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "updated": "2026-06-17",
+  "api": [
+    "https://api.auraplayer.website/api",
+    "https://tvbox.agente.website/api"
+  ],
+  "pool": [
+    "https://algoritimo.xyz/api",
+    "https://algoritimo.website/api"
+  ],
+  "sig": null
+}
