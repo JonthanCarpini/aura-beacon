@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-06-17",
+  "updated": "2026-06-30",
   "api": [
     "https://api.auraplayer.website/api",
     "https://tvbox.agente.website/api"
@@ -9,5 +9,6 @@
     "https://algoritimo.xyz/api",
     "https://algoritimo.website/api"
   ],
-  "sig": null
+  "alg": "ES256",
+  "sig": "qc3RsDDy/XBQTgIBVpUYe1jLMvDOtcZJi+h8zCa2ijMJvjZ+uqDgfpxSMTO2HTnPu08lzq8A37cpzclrSsbzJA=="
 }
